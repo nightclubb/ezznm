@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Night Club Saad — أفضل نايت كلوب في القاهرة</title>
+  <style>
+    /* ======== Reset بسيط ======== */
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+    html,body { height:100%; background:#0b0b0c; color:#eee; }
+
+    /* ======== Container ======== */
+    .container { max-width:1100px; margin:0 auto; padding:24px; }
+
+    /* ======== Header ======== */
+    header {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      padding:12px 0;
+    }
+    .logo {
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .logo img { width:56px; height:56px; object-fit:cover; border-radius:8px; }
+    .site-title { font-size:20px; font-weight:700; letter-spacing:0.6px; }
+    nav { display:flex; gap: 14PX; align-items:center; }
+    nav a { color:#ddd; text-decoration:none; padding:8px 10px; border-radius:6px; font-weight:600; }
+    nav a:hover { background:rgba(255,255,255,0.04); }
+
+    /* ======== Hero ======== */
+    .hero {
+      margin-top:18px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.04);
+      padding:28px;
+      border-radius:12px;
+      display:flex;
+      gap:24px;
+      align-items:center;
+    }
+    .hero .left { flex:1; }
+    .hero h1 { font-size:32px; margin-bottom:10px; color:#ffdf5d; }
+    .hero p.lead { font-size:16px; margin-bottom:14px; color:#f3f3f3; }
+    .cta-row { display:flex; gap:12px; align-items:center; }
+    .btn { background:#ff3b3b; color:#fff; padding:12px 18px; border-radius:8px; text-decoration:none; font-weight:700; }
+    .btn.secondary { background:transparent; border:1px solid rgba(255,255,255,0.08); color:#fff; }
+    .hero .stats { margin-top:14px; display:flex; gap:12px; flex-wrap:wrap; color:#ddd; font-weight:600; }
+
+    /* ======== Features ======== */
+    .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:18px; }
+    .card {
+      background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.03);
+      padding:16px; border-radius:10px;
+      min-height:120px;
+    }
+    .card h3 { margin-bottom:8px; color:#fff; }
+    .card p { color:#d7d7d7; font-size:14px; }
+
+    /* ======== Contact / Footer ======== */
+    .contact {
+      margin-top:20px;
+      display:flex;
+      gap:18px;
+      flex-wrap:wrap;
+      align-items:flex-start;
+    }
+    .contact .box { flex:1; min-width:240px; background:rgba(255,255,255,0.01); padding:14px; border-radius:8px; border:1px solid rgba(255,255,255,0.03); }
+    .contact h4 { margin-bottom:8px; color:#ffdf5d; }
+    .small { font-size:13px; color:#cfcfcf; }
+
+    footer {
+      margin-top:30px; text-align:center; color:#a9a9a9; font-size:13px; padding:18px 0;
+      border-top:1px dashed rgba(255,255,255,0.02);
+    }
+
+    /* ======== Responsive ======== */
+    @media (max-width:780px){
+      .hero { flex-direction:column; align-items:flex-start; }
+      header { flex-direction:column; align-items:flex-start; gap:8px; }
+      .logo img { width:48px; height:48px; }
+      .site-title { font-size:18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <!-- استخدم صورة شعارك هنا --><img src="imgs/WhatsApp Image 2025-08-27 at 1.56.09 AM.jpeg">
+     <!-- <div style="width:56px;height:56px;background:#1a1a1a;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#ffdf5d">NC</div>-->
+        <div>
+          <div class="site-title">Night Club Saad</div>
+          <div style="font-size:12px;color:#cfcfcf">أفضل نايت كلوب في القاهرة</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#">الرئيسية</a>
+        <a href="aboutus.html">عن النادي</a>
+        <a href="gallery.html">المعرض</a>
+        <a href="programs.html">البرامج</a>
+        <a href="pakages.html">الباقات</a>
+        <a href="contactus.html">التواصل</a>
+        <a class="btn" href="https://wa.me/201107069780" target="_blank">احجز الآن</a>
+      </nav>
+    </header>
+    <section class="hero" aria-label="Hero">
+      <div class="left">
+        <h1>عايز تعيش أجمد سهرة في حياتك؟</h1>
+        <p class="lead">إحنا هنا عشان نخليك تحس إنك ملك المكان! القاهرة • الجيزة • العجوزة • الشيخ زايد • التجمع الخامس — موسيقى عالمية وخدمة VIP.</p>
+
+        <div class="cta-row">
+          <a class="btn" href="https://wa.me/201107069780" target="_blank">احجز عبر واتساب</a>
+          <a class="btn secondary" href="offers.html">استكشف العروض</a>
+        </div>
+
+        <div class="stats">
+          <div>🎧 موسيقى حية</div>
+          <div>⭐ أكثر من 5000 عميل سعيد</div>
+          <div>🏆 أجواء فاخرة</div>
+        </div>
+      </div>
+
+      <div class="right" style="width:200px;">
+        <!-- مكان لصورة كبيرة/باندانا -->
+        <div style="height:200px;background:linear-gradient(135deg,#111,#2b2b2b);border-radius:10px;display:flex;align-items:center;justify-content:center;color:#888;font-weight:700">
+          <img src="imgs/FB_IMG_1756222272379.jpg" height="200PX" width="200px">
+        </div>
+        <div style="margin-top:12px;color:#cfcfcf;font-size:14px">
+          احجز الآن مع خصم 20% — العرض لفترة محدودة!
+        </div>
+      </div>
+    </section>
+
+    <section class="features" aria-label="Key features">
+      <div class="card">
+        <h3>أكثر من 5000 عميل مبسوط</h3>
+        <p>عاشوا معانا أحلى السهرات وبقوا من العيلة — التقييمات بتتكلم.</p>
+      </div>
+      <div class="card">
+        <h3>فريق محترف وخدمة VIP</h3>
+        <p>من لحظة دخولك لحد ما تخرج، هتحس إنك ملك المكان — خدمة 5 نجوم.</p>
+      </div>
+      <div class="card">
+        <h3>أمان وخصوصية 100%</h3>
+        <p>المكان مؤمن بالكامل وخصوصيتك محفوظة علشان تستمتع براحة بالك.</p>
+      </div>
+      <div class="card">
+        <h3>حفلات مميزة 24/7</h3>
+        <p>حفلات ومناسبات خاصة بنظام VIP وموسيقى عالمية طوال الموسم.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="box">
+        <h4>تواصل معنا</h4>
+        <p class="small">فريقنا متاح على مدار الساعة لمساعدتك في الحجز والإجابة على الاستفسارات.</p>
+        <p style="margin-top:8px;font-weight:800">واتساب / اتصال: <a href="tel:+201107069780" style="color:#fff;text-decoration:none">01107069780</a></p>
+        <p class="small" style="margin-top:8px">ساعات العمل: يومياً من 8:00 مساءً - 6:00 صباحاً</p>
+      </div>
+
+      <div class="box">
+        <h4>الموقع</h4>
+        <p class="small">نايل كورنيش، العجوزه، شارع النيل</p>
+        <p class="small" style="margin-top:10px">روابط سريعة:</p>
+        <p><a href="https://wa.me/201107069780" target="_blank" style="text-decoration:none;color:#ffdf5d">WhatsApp</a> • <a href="https://www.facebook.com/share/15vHRsjVoG/" target="_blank" style="text-decoration:none;color:#ffdf5d">Facebook</a> • <a href="https://instagram.com" target="_blank" style="text-decoration:none;color:#ffdf5d">Instagram</a></p>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Night Club Saad. جميع الحقوق محفوظة. — استمتع بتجربة لا تُنسى مع أفضل خدمة VIP في القاهرة
+    </footer>
+  </div>
+</body>

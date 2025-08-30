@@ -1,0 +1,3 @@
+- [x] Update contactus.html to include EmailJS library and JavaScript for form submission
+- [x] Provide instructions for user to set up EmailJS account and get IDs
+- [ ] Test the form submission
